@@ -1,0 +1,355 @@
+{
+  "schemaVersion" : 1,
+  "repo" : "selenium-java-testng-ui-Dotstrap-Automation",
+  "runId" : "nightly-48857931232-1",
+  "gitSha" : "253add9915a91210cd7134765e483a2dc2454596",
+  "recordMode" : "all",
+  "startedAt" : "2026-12-11T19:25:53.336308866Z",
+  "finishedAt" : "2026-12-11T19:26:27.415940477Z",
+  "durationMs" : 34079,
+  "environment" : {
+    "testEnv" : "ci",
+    "sauceBaseUrl" : "https://www.saucedemo.com",
+    "appBaseUrl" : "http://localhost:4173",
+    "browser" : "chrome",
+    "headless" : true,
+    "videoMode" : "stitch",
+    "java" : "21.0.13.1",
+    "os" : "Linux 7.0.0-1018-aws",
+    "recordMode" : "all"
+  },
+  "totals" : {
+    "total" : 20,
+    "passed" : 19,
+    "failed" : 0,
+    "skipped" : 1,
+    "flaky" : 0,
+    "quarantined" : 0
+  },
+  "tests" : [ {
+    "id" : "com.qaautomation.selenium.tests.app.ItemsTest#seededItemsAreListedAndDeletedThroughTheTable",
+    "title" : "items seeded through the API are listed; one deleted in the UI leaves the API",
+    "suite" : "app",
+    "featureIds" : [ "FEAT-ITEMS-01" ],
+    "tags" : [ "regression" ],
+    "status" : "skipped",
+    "durationMs" : 18099,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:25:53.450241636Z",
+    "finishedAt" : "2026-12-11T19:26:11.549854730Z",
+    "error" : {
+      "type" : "org.testng.SkipException",
+      "message" : "The UI flagship's sut-ui is not reachable at http://localhost:4173 (start it with: cd playwright-typescript-ui-Dotstrap-Automation && npm run sut)",
+      "stack" : "org.testng.SkipException: The UI flagship's sut-ui is not reachable at http://localhost:4173 (start it with: cd playwright-typescript-ui-Dotstrap-Automation && npm run sut)\n\tat com.qaautomation.selenium.clients.AppAccount.createOrSkip(AppAccount.java:36)\n\tat com.qaautomation.selenium.tests.app.ItemsTest.seededItemsAreListedAndDeletedThroughTheTable(ItemsTest.java:30)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\n\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\n\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)\n\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)\n\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\n\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)\n\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)\n\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)\n\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)\n\tat java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)\n\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\n\tat org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)"
+    },
+    "evidence" : {
+      "dir" : "app/items-test-seeded-items-are-listed-and-deleted-through-the-table/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.CartTest#badgeFollowsAddAndRemove",
+    "title" : "adding and removing items keeps the badge count right",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-CART-01" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 4549,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:13.275897778Z",
+    "finishedAt" : "2026-12-11T19:26:17.825811807Z",
+    "evidence" : {
+      "dir" : "sauce/cart-test-badge-follows-add-and-remove/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.CheckoutTest#checkoutRefusesMissingField[0]",
+    "title" : "checkout refuses a missing field with a specific message [missing first name, First Name is required]",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-CHECKOUT-02" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 4267,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:14.821267997Z",
+    "finishedAt" : "2026-12-11T19:26:19.089245289Z",
+    "evidence" : {
+      "dir" : "sauce/checkout-test-checkout-refuses-missing-field-0/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.CheckoutTest#checkoutRefusesMissingField[1]",
+    "title" : "checkout refuses a missing field with a specific message [missing last name, Last Name is required]",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-CHECKOUT-02" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 4343,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:14.821260874Z",
+    "finishedAt" : "2026-12-11T19:26:19.165048177Z",
+    "evidence" : {
+      "dir" : "sauce/checkout-test-checkout-refuses-missing-field-1/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.CheckoutTest#checkoutRefusesMissingField[2]",
+    "title" : "checkout refuses a missing field with a specific message [missing postal code, Postal Code is required]",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-CHECKOUT-02" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 3224,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:19.108122689Z",
+    "finishedAt" : "2026-12-11T19:26:22.332680257Z",
+    "evidence" : {
+      "dir" : "sauce/checkout-test-checkout-refuses-missing-field-2/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.CheckoutTest#fullCheckoutCompletes",
+    "title" : "a full checkout completes with a confirmation",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-CHECKOUT-01" ],
+    "tags" : [ "regression", "smoke" ],
+    "status" : "passed",
+    "durationMs" : 4231,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:16.474335289Z",
+    "finishedAt" : "2026-12-11T19:26:20.705768644Z",
+    "evidence" : {
+      "dir" : "sauce/checkout-test-full-checkout-completes/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.CheckoutTest#orderSummaryAddsUp",
+    "title" : "the order summary adds up: item total + tax = total",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-CHECKOUT-03" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 4563,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:17.836617348Z",
+    "finishedAt" : "2026-12-11T19:26:22.399871637Z",
+    "evidence" : {
+      "dir" : "sauce/checkout-test-order-summary-adds-up/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.InventoryTest#listsEveryProductWithNameAndPrice",
+    "title" : "the inventory lists every product with a name and a price",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-INV-01" ],
+    "tags" : [ "regression", "smoke" ],
+    "status" : "passed",
+    "durationMs" : 2057,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:20.712427674Z",
+    "finishedAt" : "2026-12-11T19:26:22.770323986Z",
+    "evidence" : {
+      "dir" : "sauce/inventory-test-lists-every-product-with-name-and-price/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.InventoryTest#productDetailOpensAndReturns",
+    "title" : "a product detail page opens from the inventory and returns",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-INV-03" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 3605,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:22.342335923Z",
+    "finishedAt" : "2026-12-11T19:26:25.948131532Z",
+    "evidence" : {
+      "dir" : "sauce/inventory-test-product-detail-opens-and-returns/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.InventoryTest#sortingOrdersTheProducts[0]",
+    "title" : "sorting orders the products [Name (A to Z)]",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-INV-02" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 2803,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:22.406264334Z",
+    "finishedAt" : "2026-12-11T19:26:25.210143966Z",
+    "evidence" : {
+      "dir" : "sauce/inventory-test-sorting-orders-the-products-0/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.InventoryTest#sortingOrdersTheProducts[1]",
+    "title" : "sorting orders the products [Name (Z to A)]",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-INV-02" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 2824,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:22.406782446Z",
+    "finishedAt" : "2026-12-11T19:26:25.231767653Z",
+    "evidence" : {
+      "dir" : "sauce/inventory-test-sorting-orders-the-products-1/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.InventoryTest#sortingOrdersTheProducts[2]",
+    "title" : "sorting orders the products [Price (low to high)]",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-INV-02" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 2175,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:25.214742624Z",
+    "finishedAt" : "2026-12-11T19:26:27.390605574Z",
+    "evidence" : {
+      "dir" : "sauce/inventory-test-sorting-orders-the-products-2/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.InventoryTest#sortingOrdersTheProducts[3]",
+    "title" : "sorting orders the products [Price (high to low)]",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-INV-02" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 2090,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:25.236502818Z",
+    "finishedAt" : "2026-12-11T19:26:27.327487527Z",
+    "evidence" : {
+      "dir" : "sauce/inventory-test-sorting-orders-the-products-3/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.LoginTest#invalidCredentialsAreRefused[0]",
+    "title" : "invalid credentials are refused with a specific message [wrong password]",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-LOGIN-02" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 19820,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:25:53.450241538Z",
+    "finishedAt" : "2026-12-11T19:26:13.270496695Z",
+    "evidence" : {
+      "dir" : "sauce/login-test-invalid-credentials-are-refused-0/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.LoginTest#invalidCredentialsAreRefused[1]",
+    "title" : "invalid credentials are refused with a specific message [unknown user]",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-LOGIN-02" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 19822,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:25:53.450482494Z",
+    "finishedAt" : "2026-12-11T19:26:13.272629081Z",
+    "evidence" : {
+      "dir" : "sauce/login-test-invalid-credentials-are-refused-1/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.LoginTest#invalidCredentialsAreRefused[2]",
+    "title" : "invalid credentials are refused with a specific message [empty username]",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-LOGIN-02" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 3091,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:13.273569293Z",
+    "finishedAt" : "2026-12-11T19:26:16.365234569Z",
+    "evidence" : {
+      "dir" : "sauce/login-test-invalid-credentials-are-refused-2/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.LoginTest#invalidCredentialsAreRefused[3]",
+    "title" : "invalid credentials are refused with a specific message [empty password]",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-LOGIN-02" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 3190,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:13.274941105Z",
+    "finishedAt" : "2026-12-11T19:26:16.465715470Z",
+    "evidence" : {
+      "dir" : "sauce/login-test-invalid-credentials-are-refused-3/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.LoginTest#lockedOutUserIsRefused",
+    "title" : "a locked-out user is refused with the lock-out message",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-LOGIN-03" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 19816,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:25:53.451043442Z",
+    "finishedAt" : "2026-12-11T19:26:13.267685833Z",
+    "evidence" : {
+      "dir" : "sauce/login-test-locked-out-user-is-refused/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.LoginTest#validCredentialsReachTheInventory",
+    "title" : "valid credentials reach the inventory",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-LOGIN-01" ],
+    "tags" : [ "regression", "smoke" ],
+    "status" : "passed",
+    "durationMs" : 3171,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:11.640420739Z",
+    "finishedAt" : "2026-12-11T19:26:14.812390030Z",
+    "evidence" : {
+      "dir" : "sauce/login-test-valid-credentials-reach-the-inventory/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  }, {
+    "id" : "com.qaautomation.selenium.tests.sauce.LogoutTest#logoutEndsTheSession",
+    "title" : "logging out returns to sign-in and the inventory is no longer reachable",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-LOGOUT-01" ],
+    "tags" : [ "regression" ],
+    "status" : "passed",
+    "durationMs" : 3157,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-11T19:26:22.803683528Z",
+    "finishedAt" : "2026-12-11T19:26:25.960922922Z",
+    "evidence" : {
+      "dir" : "sauce/logout-test-logout-ends-the-session/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  } ]
+}
