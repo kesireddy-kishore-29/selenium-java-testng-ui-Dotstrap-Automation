@@ -1,0 +1,39 @@
+{
+  "schemaVersion" : 1,
+  "repo" : "selenium-java-testng-ui-Dotstrap-Automation",
+  "runId" : "nightly-51930553542-1",
+  "gitSha" : "253add9915a91210cd7134765e483a2dc2454596",
+  "recordMode" : "all",
+  "test" : {
+    "id" : "com.qaautomation.selenium.tests.sauce.LogoutTest#logoutEndsTheSession",
+    "title" : "logging out returns to sign-in and the inventory is no longer reachable",
+    "suite" : "sauce",
+    "featureIds" : [ "FEAT-LOGOUT-01" ],
+    "tags" : [ "regression" ],
+    "status" : "retried",
+    "durationMs" : 12991,
+    "attempt" : 1,
+    "quarantined" : false,
+    "startedAt" : "2026-12-26T09:50:55.923460042Z",
+    "finishedAt" : "2026-12-26T09:51:08.914516962Z",
+    "error" : {
+      "type" : "org.openqa.selenium.TimeoutException",
+      "message" : "Expected condition failed: waiting 10 s for clickability of By.cssSelector: [data-test=\"logout-sidebar-link\"]\n(tried for 10 seconds with 500 milliseconds interval)",
+      "stack" : "org.openqa.selenium.TimeoutException: Expected condition failed: waiting 10 s for clickability of By.cssSelector: [data-test=\"logout-sidebar-link\"]\n(tried for 10 seconds with 500 milliseconds interval)\n\tat org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)\n\tat org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)\n\tat com.qaautomation.selenium.core.WaitHelper.clickable(WaitHelper.java:32)\n\tat com.qaautomation.selenium.components.SauceHeader.logout(SauceHeader.java:51)\n\tat com.qaautomation.selenium.pages.sauce.InventoryPage.logout(InventoryPage.java:130)\n\tat com.qaautomation.selenium.tests.sauce.LogoutTest.logoutEndsTheSession(LogoutTest.java:26)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\n\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\n\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)\n\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)\n\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\n\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)\n\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)\n\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)\n\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)\n\tat java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)\n\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)\n\tat org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)\n\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)",
+      "failingLocator" : "By.cssSelector: [data-test=\"logout-sidebar-link\"]"
+    },
+    "evidence" : {
+      "dir" : "sauce/logout-test-logout-ends-the-session/1",
+      "files" : [ "console.log", "fullpage.png", "meta.json", "network-log.json", "page-source.html", "screenshot.png", "video.webm" ]
+    }
+  },
+  "environment" : {
+    "browser" : "chrome",
+    "headless" : true,
+    "window" : "1366x900",
+    "videoMode" : "stitch",
+    "os" : "Linux 7.0.0-1024-azure",
+    "java" : "21.0.13.1"
+  },
+  "notes" : [ ]
+}

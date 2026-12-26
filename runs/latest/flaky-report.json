@@ -1,0 +1,13 @@
+{
+  "schemaVersion" : 1,
+  "repo" : "selenium-java-testng-ui-Dotstrap-Automation",
+  "runId" : "nightly-51930553542-1",
+  "generatedAt" : "2026-12-26T09:51:10.550277527Z",
+  "flaky" : [ {
+    "testId" : "com.qaautomation.selenium.tests.sauce.LogoutTest#logoutEndsTheSession",
+    "title" : "logging out returns to sign-in and the inventory is no longer reachable",
+    "featureIds" : [ "FEAT-LOGOUT-01" ],
+    "attempts" : 2,
+    "firstError" : "org.openqa.selenium.TimeoutException: Expected condition failed: waiting 10 s for clickability of By.cssSelector: [data-test=\"logout-sidebar-link\"]\n(tried for 10 seconds with 500 milliseconds interval)"
+  } ]
+}
